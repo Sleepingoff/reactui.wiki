@@ -1,7 +1,7 @@
 ## About Accordion
 이슈: [#2](https://github.com/Sleepingoff/reactui/issues/2#issue-2243973592)
 
-![image](https://github.com/Sleepingoff/reactui/assets/111721483/ab1dd3cd-67b9-4af3-a6fe-f72d4900a10e)
+![image](https://github.com/Sleepingoff/reactui/assets/111721483/09dc3e50-3200-41b8-8360-1f3e798ede36)
 
 ## Usage
 ```js
